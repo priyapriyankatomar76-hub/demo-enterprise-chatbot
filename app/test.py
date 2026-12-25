@@ -91,3 +91,5 @@ keys = ["priya", "rahul", "amit"]
 dic= {k: len(k) for k in keys}
 
 print(dic)
+
+
