@@ -43,3 +43,26 @@ print(name_lengths)
 
 # Day 1 check
 print(calculate_total([100, 250, 75]))
+
+class TaskManager:
+    def __init__(self):
+        self.tasks = []
+
+    def add(self, title):
+        self.tasks.append({"title": title, "done": False})
+
+    def show(self):
+        for number, task in enumerate(self.tasks,start=1):
+            mark = "✓" if task["done"] else " "
+            print(f"{number}. [{mark}] {task['title']}")
+
+    def mark_done(self, number):
+        self.tasks[number - 1]["done"] = True
+
+
+
+manager = TaskManager()
+manager.add("Learn FastAPI")
+manager.add("Write tests")
+manager.mark_done(1)
+manager.show()
